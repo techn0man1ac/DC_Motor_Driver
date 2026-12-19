@@ -9,7 +9,7 @@ Specifications:
 - PWM input: the EN pin. The EN pin is active LOW.
 - Maximum PWM frequency: 1 kHz with the PC817 optocoupler, or 10 kHz with the PC123 optocoupler.
 - BJT version: 2 A to 4 A. Use TIP122 for Q1 and Q4. Use TIP127 for Q2 and Q3. Use a 5 A fuse for FU1.
-- MOSFET version: 7 A to 10 A. Use IRF4905 for Q10 and Q6. Use IRF3205 for Q9 and Q5. Use a 10 A fuse for FU1.
+- MOSFET version: 7 A to 10 A. Use IRF4905 for Q12 and Q8. Use IRF3205 for Q11 and Q7. Use a 10 A fuse for FU1.
 
 # Video demonstration
 
